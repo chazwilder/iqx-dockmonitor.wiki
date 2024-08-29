@@ -27,3 +27,4 @@ The IQX Dock Monitor is the cornerstone of a data-driven logistics pipeline, met
     - [ ] Trailer Docked Not Started Loop
     - [ ] Shipment Started Load Not Ready
     - [ ] Trailer Start First Drop longer than 10 minutes
+    - [ ] Add Logic for aggregated TPT data once Shipment_Started is triggered
