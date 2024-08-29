@@ -18,6 +18,12 @@ The IQX Dock Monitor is the cornerstone of a data-driven logistics pipeline, met
 **Disclaimer:** This project is a proof-of-concept demonstrating the power of real-time data and analytics in warehouse management. Specific configurations and integrations may need to be adapted to your environment.
 
 ## TODO
-- [] Add Alerting
-- [] Add GRPC for other IQXShip Suite Services
-- [] Integrate RabbitMQ to Store To MongoDB For Full TPT analytics  
+- [ ] Add Alerting
+- [ ] Add GRPC for other IQXShip Suite Services
+- [ ] Integrate RabbitMQ to Store To MongoDB For Full TPT analytics  
+- [ ] Added Monitor/Altering For Shipping Delay Events
+    - [ ] Trailer Pattern Issues
+    - [ ] Trailer Suspended Loop
+    - [ ] Trailer Docked Not Started Loop
+    - [ ] Shipment Started Load Not Ready
+    - [ ] Trailer Start First Drop longer than 10 minutes
