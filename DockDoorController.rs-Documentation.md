@@ -115,5 +115,3 @@ The controller uses `Arc` (Atomic Reference Counting) for sharing components acr
 2. Consider adding a caching layer for frequently accessed data to reduce database load.
 3. Implement a more sophisticated event prioritization system in the polling cycle.
 4. Add telemetry or metrics collection to monitor the performance of various operations.
-
-By understanding and extending this controller, developers can enhance the IQX Dock Monitor system's capabilities while maintaining its core architecture and reliability.
