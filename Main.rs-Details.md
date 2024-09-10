@@ -1,54 +1,5 @@
 # IQX Dock Monitor - main.rs Documentation
 
-`
-classDiagram
-    class Main {
-        -init_logger()
-        +run()
-        +main()
-    }
-    class AppContext {
-        +settings: Arc<Settings>
-        +plc_service: PlcService
-        +alert_manager: Arc<AlertManager>
-        +db_service: DatabaseService
-        +state_manager: Arc<DockDoorStateManager>
-        +event_handler: Arc<EventHandler>
-        +dock_door_controller: Arc<DockDoorController>
-        +monitoring_worker: MonitoringWorker
-    }
-    class DockDoorController {
-        +run_polling_cycle()
-        +update_wms_events()
-        +update_wms_door_status()
-    }
-    class DatabaseService {
-        +fetch_empty_rack_count()
-    }
-    class AlertManager {
-        +handle_alert()
-    }
-    class EventHandler {
-        +run()
-    }
-    class MonitoringWorker {
-        +run()
-    }
-
-    Main --> AppContext : uses
-    AppContext --> DockDoorController : contains
-    AppContext --> DatabaseService : contains
-    AppContext --> AlertManager : contains
-    AppContext --> EventHandler : contains
-    AppContext --> MonitoringWorker : contains
-`
-
-Certainly! I'll create a detailed class diagram for the `main.rs` file and provide a wiki-style explanation for another developer to understand and continue development. Let's start with the class diagram.
-
-
-
-First, let's create a class diagram for `main.rs`:
-
 ```mermaid
 classDiagram
     class Main {
